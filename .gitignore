@@ -1,0 +1,13 @@
+# Cargo build outputs
+/target/
+
+# Local workspace state
+/.capsule/
+.env
+.env.*
+!.env.example
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
